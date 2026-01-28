@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DistribuidoraLaEstrella/static/css/main.28daff15.css",
+    "main.js": "/DistribuidoraLaEstrella/static/js/main.8eabf656.js",
+    "index.html": "/DistribuidoraLaEstrella/index.html",
+    "main.28daff15.css.map": "/DistribuidoraLaEstrella/static/css/main.28daff15.css.map",
+    "main.8eabf656.js.map": "/DistribuidoraLaEstrella/static/js/main.8eabf656.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.28daff15.css",
+    "static/js/main.8eabf656.js"
+  ]
+}
